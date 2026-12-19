@@ -1,0 +1,51 @@
+{
+  "name": "gha-security-guard",
+  "displayName": "GitHub Actions Security & CI-Cost Guard",
+  "description": "100% offline GitHub Actions workflow security & CI-cost auditor. Inline diagnostics for script injection, pwn requests, unpinned actions, and runaway runner bills.",
+  "version": "1.0.0",
+  "publisher": "soldevtools",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Linters",
+    "Programming Languages",
+    "Other"
+  ],
+  "keywords": [
+    "github-actions",
+    "workflow",
+    "security",
+    "ci-cd",
+    "linter",
+    "devops",
+    "ci-cost",
+    "yaml",
+    "audit"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tlf2232003-lgtm/vscode-gha-security-guard"
+  },
+  "activationEvents": [
+    "onLanguage:yaml",
+    "onLanguage:github-actions-workflow"
+  ],
+  "main": "./extension.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "ghaSecurityGuard.showAuditSummary",
+        "title": "GHA Security Guard: Show Workflow Audit Summary"
+      },
+      {
+        "command": "ghaSecurityGuard.openBrowserChecker",
+        "title": "GHA Security Guard: Open Browser Checker"
+      }
+    ]
+  }
+}
